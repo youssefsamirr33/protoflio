@@ -1,0 +1,29 @@
+# Place your media files here
+# 
+# Directory structure:
+# public/
+#   images/
+#     profile.jpg
+#     clients/
+#       edukido.png
+#       espressolab.png
+#       ...
+#     reels/
+#       reel-1-thumb.jpg
+#       ...
+#     designs/
+#       design-1.jpg
+#       ...
+#   videos/
+#     reels/
+#       reel-1.mp4
+#       ...
+#   audio/
+#     voiceover/
+#       commercial-1.mp3
+#       ...
+#   pdfs/
+#     scripts/
+#       brand-campaign.pdf
+#       ...
+
